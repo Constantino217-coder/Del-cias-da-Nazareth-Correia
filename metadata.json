@@ -1,0 +1,6 @@
+{
+  "name": "Delícias da Nazareth Correia",
+  "description": "Website oficial e montra comercial da marca de confeitaria artesanal Delícias da Nazareth Correia — bolos, doces, salgados, cupcakes e sobremesas personalizadas sob encomenda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
